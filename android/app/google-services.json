@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "772084185962",
+    "project_id": "video-call-6c7b8",
+    "storage_bucket": "video-call-6c7b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772084185962:android:6a394219aeb1a671304313",
+        "android_client_info": {
+          "package_name": "com.example.video_call"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "772084185962-vqgb5u5fei10i63kd09bljg0brn3juoa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-vIXoO6ENfVsLCSXhLNzJM7eiU3sWS_U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "772084185962-vqgb5u5fei10i63kd09bljg0brn3juoa.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "772084185962-e3rh8e1rhmj9ivcbb9geltn5ij8ap1er.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.videoCall"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
